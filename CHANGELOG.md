@@ -9,4 +9,4 @@ Versions are `MAJOR.MINOR.PATCH`, newest first. The commits hold the detail. The
 - **Referrals and CRM:** the referral flow, the CRM adapters with an outbox and the dashboards (#3).
 - **Frontend:** the React app, white-label and in English and Spanish, with demo data (#4).
 - **Release work:** containers, the Cloud Run deploy workflow and the docs (#5).
-- The README opens with the project's badges and links.
+- The README opens with the project's logo, badges and links.
