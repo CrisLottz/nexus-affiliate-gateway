@@ -1,6 +1,39 @@
-# Nexus Affiliate Gateway
+<h1 align="center">Nexus Affiliate Gateway</h1>
 
-**White-label referral tracking for promoter-driven lead generation.** Each promoter gets a personal referral link; every lead that signs up through it is stored with its attribution, synced to your CRM, and counted on a live leaderboard.
+<p align="center">
+  <b>White-label referral tracking for promoter-driven lead generation.</b><br>
+  Each promoter gets a personal link; every lead that signs up through it is stored<br>
+  with its attribution, synced to your CRM and counted on a live leaderboard.
+</p>
+
+<p align="center">
+  <a href="https://github.com/CrisLottz/nexus-affiliate-gateway/actions/workflows/ci.yml"><img alt="Checks" src="https://img.shields.io/github/actions/workflow/status/CrisLottz/nexus-affiliate-gateway/ci.yml?branch=main&label=checks&style=flat-square"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/CrisLottz/nexus-affiliate-gateway?label=license&style=flat-square&color=8C1D33"></a>
+  <a href="#roadmap"><img alt="status: v1 built, not deployed yet" src="https://img.shields.io/badge/status-v1%20built%2C%20not%20deployed%20yet-8C1D33?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="https://flask.palletsprojects.com"><img alt="Flask" src="https://img.shields.io/badge/Flask-2A2E35?style=for-the-badge&logo=flask&logoColor=ECE7DC"></a>
+  <a href="https://www.sqlalchemy.org"><img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-2A2E35?style=for-the-badge&logo=sqlalchemy&logoColor=ECE7DC"></a>
+  <a href="https://pydantic.dev"><img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-2A2E35?style=for-the-badge&logo=pydantic&logoColor=ECE7DC"></a>
+  <a href="https://www.postgresql.org"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-2A2E35?style=for-the-badge&logo=postgresql&logoColor=ECE7DC"></a>
+  <a href="https://www.hubspot.com"><img alt="HubSpot" src="https://img.shields.io/badge/HubSpot-2A2E35?style=for-the-badge&logo=hubspot&logoColor=ECE7DC"></a>
+  <br>
+  <a href="https://react.dev"><img alt="React" src="https://img.shields.io/badge/React-2A2E35?style=for-the-badge&logo=react&logoColor=ECE7DC"></a>
+  <a href="https://www.typescriptlang.org"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2A2E35?style=for-the-badge&logo=typescript&logoColor=ECE7DC"></a>
+  <a href="https://tailwindcss.com"><img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-2A2E35?style=for-the-badge&logo=tailwindcss&logoColor=ECE7DC"></a>
+  <a href="https://www.docker.com"><img alt="Docker" src="https://img.shields.io/badge/Docker-2A2E35?style=for-the-badge&logo=docker&logoColor=ECE7DC"></a>
+  <a href="https://cloud.google.com/run"><img alt="Cloud Run" src="https://img.shields.io/badge/Cloud%20Run-2A2E35?style=for-the-badge&logo=googlecloud&logoColor=ECE7DC"></a>
+</p>
+
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#how-nexus-solves-it">How it works</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#api">API</a> ·
+  <a href="#roadmap">Roadmap</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
 
 > **Status: v1 feature-complete, not deployed yet.** Steps 1–8 and 10 of the [roadmap](#roadmap) are done and tested; the Cloud Run deploy workflow is written and waits for the cloud accounts (step 0/9).
 
