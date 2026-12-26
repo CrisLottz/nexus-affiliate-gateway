@@ -193,6 +193,28 @@ CI runs the suite on SQLite **and** on a Postgres 17 service, type-checks and bu
 - [ ] **9. Deploy** — Cloud Run, Secret Manager, Cloud Scheduler for the outbox, automatic deploys from GitHub Actions *(workflow and guide ready; needs the cloud accounts)*
 - [ ] **10. Release** — demo mode with sample data, architecture docs, screenshots, v1.0 *(all done except the public demo URL and the v1.0 tag, which follow the deploy)*
 
+## More projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/CrisLottz/app-walkthrough-skill"><img src="https://raw.githubusercontent.com/CrisLottz/app-walkthrough-skill/main/docs/brand/app-walkthrough-skill_social_preview.jpg" alt="App Walkthrough Skill"></a><br>
+      <a href="https://github.com/CrisLottz/app-walkthrough-skill"><b>App Walkthrough Skill</b></a><br>
+      Your AI agent records a narrated demo video of your web app.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/CrisLottz/wayfinder"><img src="https://raw.githubusercontent.com/CrisLottz/wayfinder/main/docs/brand/wayfinder_social_preview.jpg" alt="Wayfinder"></a><br>
+      <a href="https://github.com/CrisLottz/wayfinder"><b>Wayfinder</b></a><br>
+      A local voice agent for Windows: ask it where something is and it shows you.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/CrisLottz/vaultscapes"><img src="https://raw.githubusercontent.com/CrisLottz/vaultscapes/main/docs/brand/vaultscapes_social_preview.jpg" alt="Vaultscapes"></a><br>
+      <a href="https://github.com/CrisLottz/vaultscapes"><b>Vaultscapes</b></a><br>
+      Your Obsidian vault as a galaxy, a brain or a synoptic chart.
+    </td>
+  </tr>
+</table>
+
 ## License
 
 [MIT](LICENSE)
