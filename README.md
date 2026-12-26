@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/nexus-affiliate-gateway_logo_512.png" alt="The Nexus Affiliate Gateway logo: three promoters on a striped podium, the first one in red with a referral link on the block" width="140">
+</p>
+
 <h1 align="center">Nexus Affiliate Gateway</h1>
 
 <p align="center">
